@@ -1,0 +1,4 @@
+Model,Training Accuracy,Test Accuracy
+Unrestricted Decision Tree,1.0,0.9122807017543859
+Depth-Controlled Decision Tree,0.9824175824175824,0.9298245614035088
+Random Forest,1.0,0.956140350877193

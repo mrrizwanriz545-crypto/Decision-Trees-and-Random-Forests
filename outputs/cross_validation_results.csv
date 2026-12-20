@@ -1,0 +1,3 @@
+Model,Mean CV Accuracy,CV Standard Deviation
+Depth-Controlled Decision Tree,0.9274725274725275,0.00538349394018279
+Random Forest,0.9626373626373628,0.01785502946073838
